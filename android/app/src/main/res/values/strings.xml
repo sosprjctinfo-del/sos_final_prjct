@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SOS Alert</string>
+    <string name="title_activity_main">SOS Alert</string>
+    <string name="package_name">com.sos.alert.system</string>
+    <string name="custom_url_scheme">com.sos.alert.system</string>
+    <string name="accessibility_description">Enables 5-press power button or volume key detection for SOS.</string>
+</resources>
